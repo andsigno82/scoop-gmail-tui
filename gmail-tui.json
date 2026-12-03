@@ -1,0 +1,15 @@
+{
+    "version": "0.3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/andsigno82/gmail-tui/releases/download/v0.3.0/gmail-tui_0.3.0_windows_amd64.zip",
+            "bin": [
+                "gmail-tui.exe"
+            ],
+            "hash": "8f5f0c3ae26d90bead17565fe626fcbe34b382dccb670eac6611e5bcb09113d0"
+        }
+    },
+    "homepage": "https://github.com/andsigno82/gmail-tui",
+    "license": "MIT",
+    "description": "A Gmail client for your terminal, built with Charm."
+}
